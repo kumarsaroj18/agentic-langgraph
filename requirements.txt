@@ -1,0 +1,8 @@
+langchain
+langchain-ollama
+langgraph
+langsmith
+python-dotenv
+langchain_tavily
+langchain-mcp-adapters
+mcp
